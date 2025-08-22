@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style2.css">
+    <title>Formulario</title>
+</head>
+<body>
+        <h1>Formulário de interação</h1>
+    <form action="">
+         <!-- form é formularios, action é a ação do site como login e tal -->
+        <label for="nome">Digite seu nome</label>
+          <!-- label é a etiqueta do input (o que voce vai colocar dentro) -->
+    <input type="text" name="nome" id="nome" value="Digite aqui">
+<!-- id é para quando clicar no nome ele direcionar para escrever -->
+        <br>
+        <br>
+
+</form>
+
+ <form action="">
+         <!-- form é formularios, action é a ação do site como login e tal -->
+        <label for="nome">Digite seu endereço</label>
+          <!-- label é a etiqueta do input (o que voce vai colocar dentro) -->
+    <input type="text" name="end" id="end" value="Rua e nr">
+<!-- id é para quando clicar no nome ele direcionar para escrever -->
+        <br>
+        <br>
+
+</form>
+
+ <form action="">
+         <!-- form é formularios, action é a ação do site como login e tal -->
+        <label for="nome">Digite o bairro</label>
+          <!-- label é a etiqueta do input (o que voce vai colocar dentro) -->
+    <input type="text" name="bairro" id="bairro" value="Bairro">
+<!-- id é para quando clicar no nome ele direcionar para escrever -->
+        <br>
+        <br>
+
+ <form action="">
+         <!-- form é formularios, action é a ação do site como login e tal -->
+        <label for="nome">Digite a cidade</label>
+          <!-- label é a etiqueta do input (o que voce vai colocar dentro) -->
+    <input type="text" name="city" id="city" value="Santo André">
+<!-- id é para quando clicar no nome ele direcionar para escrever -->
+        <br>
+        <br>
+<label for="msg">Entre com sua mensagem</label>
+        <br>
+<textarea name="msg" id="msg" cols="30" rows="10" placeholder="Digite até 500 caracteres" maxlength="500"></textarea>
+
+</form>
+        <br>
+    <span>Escolha o(s) modelo(s) de trabalho</span>
+        <ul>
+    <li>
+         <input type="checkbox" name="list" id="list">
+        <label for="list">Presencial</label>
+    </li>
+    <li>
+        <input type="checkbox" name="list2" id="list2">
+        <label for="list2">Remotol</label>
+    </li>
+     <li>
+        <input type="checkbox" name="list3" id="list3">
+        <label for="list3">Híbrido</label>
+    </li>
+    </ul>
+    <br>
+        <span>Escolha o período de trabalho:</span>
+    <ul>
+        <li>
+        <input type="checkbox" name="escl" id="escl">
+        <label for="escl">Manhã</label>
+    </li>
+    <li>
+        <input type="checkbox" name="escl2" id="escl2">
+        <label for="escl2">Tarde</label>
+    </li>
+    <li>
+        <input type="checkbox" name="escl3" id="escl3">
+        <label for="escl3">Noite</label>
+    </li>
+    </ul>
+
+    <label for="categoria">Escolha um estado:</label>
+<select id="categoria" name="categoria">
+  <optgroup label="Estados">
+    <option value="bahia">Espirito Santo</option>
+    <option value="rio de Janeiro">Rio de Janeiro</option>
+  </optgroup>
+    <option value="Minas Gerais">Minas Gerais</option>
+    <option value="são paulo">São Paulo</option>
+  </optgroup>
+  <option value="outra">Outra categoria</option>
+</select>
+        <br>
+        <br>
+
+    <input type="checkbox" name="Termos" value="Termos"> Aceita os termos de uso do site
+        <br>
+    <input type="submit" name="Enviar dados" value="Enviar dados">
+    <input type="submit" name="Limpar os campos" value="Limpar os campos">
+
+</body>
+</html>
